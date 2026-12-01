@@ -1,6 +1,6 @@
 # Modular 0D Framework
 
-[中文](README.zh-CN.md) · [English](README.md) · [日本語](README.ja.md) · [Deutsch](README.de.md)
+[English](README.md) · [Chinese](README.zh-CN.md) · [Japanese](README.ja.md) · [German](README.de.md)
 
 This repository contains dynamic engine and gas-exchange models only.
 Steady-state Brayton/Rankine and exergy analysis are maintained separately in
